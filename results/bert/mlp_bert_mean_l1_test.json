@@ -1,0 +1,16 @@
+{
+  "name": "bert_mean_l1",
+  "hidden_layers": "(256,)",
+  "dropout": "0.3",
+  "lr": "0.0003",
+  "weight_decay": "0.0001",
+  "balanced": "False",
+  "best_epoch": 23,
+  "f1_val": 0.599305513298302,
+  "accuracy": 0.655,
+  "macro_f1": 0.5919865133932781,
+  "ic95": [
+    0.5693521196164814,
+    0.6112157130610788
+  ]
+}

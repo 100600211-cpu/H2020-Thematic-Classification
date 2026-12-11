@@ -1,0 +1,180 @@
+{
+  "chosen": {
+    "config": "glove_300",
+    "source": "pretrained GloVe",
+    "dim": 300,
+    "window": null,
+    "averaging": "tfidf",
+    "C": 0.1,
+    "f1_val": 0.32456006924092756,
+    "acc_val": 0.45380604796663193,
+    "empty_train": 1,
+    "empty_val": 0
+  },
+  "train_tokens": 3403999,
+  "min_count": 5,
+  "epochs": 10,
+  "empty_docs": {
+    "train": 1,
+    "val": 0,
+    "test": 0
+  },
+  "oov": {
+    "trained_d100_w5": {
+      "train": {
+        "tokens": 3403999,
+        "types": 75151,
+        "oov_token_rate": 0.025831382441651715,
+        "oov_type_rate": 0.7075621082886455
+      },
+      "val": {
+        "tokens": 727479,
+        "types": 31242,
+        "oov_token_rate": 0.036192110012797624,
+        "oov_type_rate": 0.4971832789194034
+      },
+      "test": {
+        "tokens": 729957,
+        "types": 31093,
+        "oov_token_rate": 0.036144594818598906,
+        "oov_type_rate": 0.4992120412954684
+      },
+      "vocabulary": 21977
+    },
+    "trained_d100_w10": {
+      "train": {
+        "tokens": 3403999,
+        "types": 75151,
+        "oov_token_rate": 0.025831382441651715,
+        "oov_type_rate": 0.7075621082886455
+      },
+      "val": {
+        "tokens": 727479,
+        "types": 31242,
+        "oov_token_rate": 0.036192110012797624,
+        "oov_type_rate": 0.4971832789194034
+      },
+      "test": {
+        "tokens": 729957,
+        "types": 31093,
+        "oov_token_rate": 0.036144594818598906,
+        "oov_type_rate": 0.4992120412954684
+      },
+      "vocabulary": 21977
+    },
+    "trained_d300_w5": {
+      "train": {
+        "tokens": 3403999,
+        "types": 75151,
+        "oov_token_rate": 0.025831382441651715,
+        "oov_type_rate": 0.7075621082886455
+      },
+      "val": {
+        "tokens": 727479,
+        "types": 31242,
+        "oov_token_rate": 0.036192110012797624,
+        "oov_type_rate": 0.4971832789194034
+      },
+      "test": {
+        "tokens": 729957,
+        "types": 31093,
+        "oov_token_rate": 0.036144594818598906,
+        "oov_type_rate": 0.4992120412954684
+      },
+      "vocabulary": 21977
+    },
+    "trained_d300_w10": {
+      "train": {
+        "tokens": 3403999,
+        "types": 75151,
+        "oov_token_rate": 0.025831382441651715,
+        "oov_type_rate": 0.7075621082886455
+      },
+      "val": {
+        "tokens": 727479,
+        "types": 31242,
+        "oov_token_rate": 0.036192110012797624,
+        "oov_type_rate": 0.4971832789194034
+      },
+      "test": {
+        "tokens": 729957,
+        "types": 31093,
+        "oov_token_rate": 0.036144594818598906,
+        "oov_type_rate": 0.4992120412954684
+      },
+      "vocabulary": 21977
+    },
+    "glove_300": {
+      "train": {
+        "tokens": 3403999,
+        "types": 75151,
+        "oov_token_rate": 0.025037022631322747,
+        "oov_type_rate": 0.4625487352131043
+      },
+      "val": {
+        "tokens": 727479,
+        "types": 31242,
+        "oov_token_rate": 0.025526510043588888,
+        "oov_type_rate": 0.2914986236476538
+      },
+      "test": {
+        "tokens": 729957,
+        "types": 31093,
+        "oov_token_rate": 0.025104218467663163,
+        "oov_type_rate": 0.29437493969703793
+      },
+      "vocabulary": 400000
+    }
+  },
+  "neighbours_model": "trained_d300_w5",
+  "neighbours": {
+    "vaccine": [
+      "vaccination",
+      "isolda",
+      "flu",
+      "mva",
+      "prophylactic",
+      "zebov"
+    ],
+    "photovoltaic": [
+      "solar",
+      "dssc",
+      "opv",
+      "hcpv",
+      "teg",
+      "pv"
+    ],
+    "quantum": [
+      "qip",
+      "ultracold",
+      "entanglement",
+      "polaritonic",
+      "decoherence",
+      "qubit"
+    ],
+    "migration": [
+      "migratory",
+      "migrating",
+      "cbi",
+      "flyway",
+      "illiteracy",
+      "marginality"
+    ],
+    "algorithm": [
+      "algorithms",
+      "nsp",
+      "unsupervised",
+      "mbda",
+      "ila",
+      "preprocessing"
+    ],
+    "soil": [
+      "dryland",
+      "aboveground",
+      "resetting",
+      "belowground",
+      "nitrification",
+      "wetland"
+    ]
+  }
+}

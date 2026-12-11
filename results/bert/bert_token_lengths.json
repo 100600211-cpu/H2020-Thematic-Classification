@@ -1,0 +1,9 @@
+{
+  "model": "bert-base-uncased",
+  "n_abstracts": 31982,
+  "median": 366.0,
+  "p95": 423.0,
+  "max": 838,
+  "over_512": 28,
+  "over_512_pct": 0.08754924645112876
+}

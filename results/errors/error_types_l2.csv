@@ -1,0 +1,9 @@
+,accuracy,'any-area' accuracy,errors,% errors: ambiguity,% errors: sibling,% errors: unrelated
+TF-IDF + LogReg,50.8,76.8,2360.0,52.7,15.8,31.4
+TF-IDF + MLP,45.6,71.0,2609.0,46.6,17.6,35.8
+W2V + LogReg,45.7,70.7,2608.0,46.1,18.0,35.9
+W2V + MLP,43.0,67.4,2735.0,42.8,18.3,38.9
+BERT frozen + LogReg,45.8,71.4,2600.0,47.1,17.7,35.2
+BERT frozen + MLP,42.8,67.2,2745.0,42.7,19.6,37.7
+BERT fine-tuning,59.8,80.0,1932.0,50.4,15.3,34.3
+"(random, train proportions)",5.4,11.6,4538.6,6.5,19.1,74.3

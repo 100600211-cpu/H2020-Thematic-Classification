@@ -1,0 +1,16 @@
+true,predicted,errors,ambiguous,% ambiguous,siblings,base rate %
+clinical medicine,basic medicine,35,10,29.0,True,19.4
+biological sciences,basic medicine,34,17,50.0,False,10.4
+computer and information sciences,"electrical engineering, electronic engineering, information engineering",27,9,33.0,False,12.8
+"electrical engineering, electronic engineering, information engineering",physical sciences,25,12,48.0,False,9.8
+basic medicine,clinical medicine,23,20,87.0,True,30.3
+physical sciences,biological sciences,23,16,70.0,True,11.7
+computer and information sciences,economics and business,21,5,24.0,False,8.0
+"electrical engineering, electronic engineering, information engineering",computer and information sciences,21,9,43.0,False,26.6
+basic medicine,biological sciences,20,14,70.0,False,43.9
+economics and business,computer and information sciences,20,13,65.0,False,18.3
+biological sciences,earth and related environmental sciences,18,11,61.0,True,5.8
+chemical sciences,biological sciences,18,14,78.0,True,20.7
+sociology,computer and information sciences,17,13,76.0,False,20.9
+clinical medicine,biological sciences,16,11,69.0,False,20.5
+earth and related environmental sciences,biological sciences,16,8,50.0,True,11.1

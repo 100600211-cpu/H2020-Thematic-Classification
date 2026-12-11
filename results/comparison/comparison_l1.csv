@@ -1,0 +1,9 @@
+configuration,representation,model,accuracy,acc IC95 low,acc IC95 high,macro-F1,mF1 IC95 low,mF1 IC95 high,weighted-F1
+Majority class,—,Majority class,39.17,37.85,40.65,9.38,9.15,9.63,22.05
+TF-IDF + LogReg,TF-IDF,LogReg,66.67,65.27,68.04,62.93,60.86,64.93,66.77
+TF-IDF + MLP,TF-IDF,MLP,66.75,65.4,68.15,60.84,58.69,62.84,66.57
+W2V + LogReg,Word2Vec,LogReg,64.31,63.0,65.6,58.67,56.44,60.68,64.09
+W2V + MLP,Word2Vec,MLP,65.81,64.48,67.08,61.5,59.38,63.57,65.56
+BERT frozen + LogReg,BERT frozen,LogReg,65.02,63.65,66.29,58.96,56.68,61.02,64.75
+BERT frozen + MLP,BERT frozen,MLP,65.5,64.15,66.77,59.2,57.0,61.1,65.21
+BERT fine-tuning,BERT fine-tuned,Fine-tuning,72.56,71.29,73.77,67.37,65.21,69.27,72.41

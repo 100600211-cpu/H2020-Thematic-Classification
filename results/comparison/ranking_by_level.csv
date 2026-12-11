@@ -1,0 +1,7 @@
+,l2,l2,l2,l2,l1,l1,l1,l1
+,best configuration,macro-F1,rank,Δ vs next,best configuration,macro-F1,rank,Δ vs next
+representation,,,,,,,,
+BERT fine-tuned,BERT fine-tuning,45.21,1,+6.2 (signif.),BERT fine-tuning,67.37,1,+4.4 (signif.)
+TF-IDF,TF-IDF + LogReg,39.0,2,+6.9 (signif.),TF-IDF + LogReg,62.93,2,+1.4 (n.s.)
+BERT frozen,BERT frozen + MLP,32.08,3,+0.3 (n.s.),BERT frozen + MLP,59.2,4,
+Word2Vec,W2V + MLP,31.82,4,,W2V + MLP,61.5,3,+2.3 (n.s.)

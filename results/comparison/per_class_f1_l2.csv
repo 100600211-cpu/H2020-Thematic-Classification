@@ -1,0 +1,40 @@
+name,support,Majority class,TF-IDF + LogReg,TF-IDF + MLP,W2V + LogReg,W2V + MLP,BERT frozen + LogReg,BERT frozen + MLP,BERT fine-tuning
+biological sciences,520,19.5,55.8,51.7,54.9,48.2,54.4,47.7,66.5
+computer and information sciences,438,0.0,48.8,42.8,45.1,39.1,48.0,41.7,60.6
+physical sciences,393,0.0,60.6,57.2,57.5,57.1,57.9,56.7,66.1
+environmental engineering,305,0.0,56.6,53.7,53.0,50.7,54.5,50.1,66.7
+basic medicine,287,0.0,54.7,47.7,48.8,47.7,46.4,47.4,65.8
+"electrical engineering, electronic engineering, information engineering",286,0.0,48.6,47.5,40.4,45.6,44.0,43.1,54.0
+economics and business,284,0.0,48.5,46.0,45.1,45.9,45.1,44.2,61.3
+clinical medicine,283,0.0,56.1,50.4,50.5,47.8,53.1,49.6,61.4
+chemical sciences,237,0.0,51.1,47.8,46.6,46.7,43.2,43.7,60.5
+sociology,211,0.0,47.8,36.6,38.5,33.0,38.9,34.8,54.4
+social geography,172,0.0,63.4,62.3,48.4,48.4,48.3,50.6,69.9
+earth and related environmental sciences,153,0.0,51.8,48.2,49.2,47.3,46.1,47.7,55.1
+materials engineering,143,0.0,45.7,41.9,39.7,41.8,34.2,34.2,53.7
+mathematics,139,0.0,61.8,56.8,52.7,54.2,56.1,55.1,67.9
+political sciences,127,0.0,43.6,38.1,38.9,34.9,41.6,38.8,59.8
+medical biotechnology,106,0.0,54.2,49.6,35.5,40.7,36.3,41.1,67.9
+health sciences,92,0.0,44.5,31.4,20.1,30.0,19.0,30.5,40.9
+mechanical engineering,85,0.0,37.9,35.0,32.3,29.8,23.3,26.9,48.8
+"agriculture, forestry, and fisheries",69,0.0,39.0,31.1,39.1,39.2,31.2,30.5,38.8
+history and archaeology,51,0.0,40.0,37.4,34.7,34.8,25.9,32.6,39.6
+civil engineering,47,0.0,29.7,24.0,18.2,19.2,15.8,16.2,33.3
+languages and literature,47,0.0,44.7,44.8,37.1,38.7,36.4,41.9,56.2
+psychology,43,0.0,40.4,23.3,17.4,19.3,31.9,26.3,46.3
+nanotechnology,38,0.0,43.8,32.8,32.3,27.7,22.2,29.0,51.4
+"philosophy, ethics and religion",35,0.0,53.8,58.4,52.6,58.2,50.0,53.5,67.6
+other engineering and technologies,33,0.0,41.0,31.8,22.2,37.4,12.0,37.2,38.6
+arts,29,0.0,41.8,33.3,24.5,33.3,44.8,36.1,47.5
+law,22,0.0,54.8,41.8,40.0,41.1,24.4,43.1,47.6
+educational sciences,21,0.0,36.7,32.3,17.6,19.4,22.2,20.0,29.4
+animal and dairy science,20,0.0,32.0,28.6,21.6,30.5,21.1,25.0,44.4
+chemical engineering,20,0.0,16.7,14.6,12.5,10.9,0.0,8.2,47.1
+medical engineering,19,0.0,24.6,24.2,12.5,11.8,16.0,23.2,37.8
+industrial biotechnology,14,0.0,15.0,9.5,8.7,21.3,0.0,18.2,8.3
+other humanities,10,0.0,13.3,23.1,0.0,9.5,0.0,26.7,14.3
+media and communications,6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+agricultural biotechnology,5,0.0,22.2,0.0,0.0,0.0,0.0,0.0,0.0
+environmental biotechnology,5,0.0,0.0,40.0,0.0,0.0,0.0,0.0,0.0
+veterinary sciences,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,33.3
+other medical sciences,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

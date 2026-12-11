@@ -1,0 +1,40 @@
+,health sciences,basic medicine,medical biotechnology,clinical medicine,other medical sciences,physical sciences,earth and related environmental sciences,computer and information sciences,biological sciences,mathematics,chemical sciences,medical engineering,other engineering and technologies,industrial biotechnology,materials engineering,chemical engineering,environmental engineering,nanotechnology,environmental biotechnology,"electrical engineering, electronic engineering, information engineering",mechanical engineering,civil engineering,agricultural biotechnology,"agriculture, forestry, and fisheries",animal and dairy science,veterinary sciences,law,economics and business,psychology,political sciences,social geography,sociology,media and communications,educational sciences,languages and literature,arts,"philosophy, ethics and religion",history and archaeology,other humanities
+health sciences,38,7,2,8,0,0,2,3,6,0,0,1,5,0,0,0,1,1,0,0,0,0,0,3,1,1,0,2,1,5,0,1,0,1,1,0,2,0,0
+basic medicine,25,131,20,42,0,2,1,4,25,1,8,5,4,0,1,1,0,2,0,1,1,1,0,3,3,1,0,1,1,0,0,2,0,1,0,0,0,0,0
+medical biotechnology,2,3,64,11,0,0,0,1,7,0,2,2,2,0,2,0,2,2,0,0,2,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+clinical medicine,17,28,17,149,0,1,0,9,15,3,4,10,4,1,5,0,1,1,0,5,2,0,0,0,0,1,0,0,6,0,1,0,0,0,3,0,0,0,0
+other medical sciences,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+physical sciences,3,7,1,5,0,203,12,3,23,18,15,5,7,1,17,3,4,18,0,9,10,2,0,5,0,0,0,2,0,1,8,2,0,0,6,0,0,3,0
+earth and related environmental sciences,3,0,0,1,0,3,87,0,10,1,2,0,0,0,3,1,4,1,0,1,4,5,0,6,0,0,0,2,1,5,4,2,0,0,2,0,0,3,2
+computer and information sciences,14,12,2,13,0,17,7,153,8,18,5,3,3,1,9,0,12,5,0,24,16,10,0,2,2,0,6,14,16,9,10,19,3,5,8,9,1,2,0
+biological sciences,20,46,26,33,1,10,30,18,231,2,12,2,2,8,4,1,4,6,0,4,1,4,1,19,1,0,3,8,6,5,2,3,0,3,1,0,1,2,0
+mathematics,0,4,0,1,0,13,3,7,4,79,0,0,0,1,2,0,1,1,0,2,8,4,0,0,0,0,1,0,0,1,3,1,0,1,1,1,0,0,0
+chemical sciences,5,8,4,11,0,16,11,3,15,1,101,0,2,4,9,3,14,6,1,0,5,2,1,5,0,0,0,2,0,0,3,1,0,0,0,0,0,4,0
+medical engineering,0,0,0,4,0,0,1,2,0,0,0,8,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+other engineering and technologies,1,2,1,1,0,0,0,0,0,1,0,0,17,0,1,0,2,0,0,1,0,0,0,1,0,0,0,3,1,1,0,0,0,0,0,0,0,0,0
+industrial biotechnology,0,1,3,0,0,0,0,0,2,0,0,0,1,2,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0
+materials engineering,0,1,3,2,0,6,1,0,4,1,4,1,4,3,69,1,8,8,0,5,10,2,0,3,0,0,0,1,0,0,1,2,0,0,0,2,0,1,0
+chemical engineering,0,0,3,0,0,3,1,0,0,0,3,0,1,1,2,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+environmental engineering,1,0,0,1,0,2,15,3,2,4,13,0,1,2,16,2,154,6,1,8,11,22,0,2,1,0,1,7,0,10,14,3,1,1,0,0,0,0,1
+nanotechnology,0,0,1,0,0,4,0,0,1,0,1,0,1,0,3,0,0,21,0,0,2,0,1,0,0,0,0,0,0,0,2,0,0,1,0,0,0,0,0
+environmental biotechnology,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"electrical engineering, electronic engineering, information engineering",1,1,1,6,0,22,7,23,1,4,6,5,3,0,7,0,15,7,0,116,13,6,0,3,0,0,1,8,4,1,15,1,1,2,1,4,0,1,0
+mechanical engineering,1,0,0,2,0,3,0,1,0,0,0,0,3,0,8,1,5,1,0,7,41,3,0,0,0,0,0,1,1,0,5,2,0,0,0,0,0,0,0
+civil engineering,1,0,0,0,0,0,3,0,1,2,0,0,0,1,2,1,6,0,0,2,1,18,0,0,2,0,0,1,0,2,0,1,0,0,0,0,0,3,0
+agricultural biotechnology,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"agriculture, forestry, and fisheries",3,0,0,0,0,0,2,1,6,0,1,0,1,0,3,0,2,0,0,4,0,1,1,26,3,0,0,3,0,4,0,2,1,3,0,0,0,2,0
+animal and dairy science,0,1,0,0,0,0,0,0,1,0,0,0,4,0,0,0,0,1,0,0,0,0,0,3,7,0,0,2,0,0,0,0,0,1,0,0,0,0,0
+veterinary sciences,1,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+law,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,14,0,0,2,0,1,0,0,0,0,0,1,0
+economics and business,5,6,1,7,0,2,8,20,3,3,1,1,4,1,5,2,14,0,1,7,3,7,0,8,5,0,2,109,5,17,7,18,0,7,0,1,1,3,0
+psychology,1,0,1,2,0,0,0,5,0,1,0,2,2,0,0,0,1,0,0,0,2,0,0,0,0,0,0,2,14,2,0,3,0,0,5,0,0,0,0
+political sciences,1,0,1,0,0,3,2,4,1,0,1,1,0,1,1,0,4,1,0,1,1,2,0,1,1,0,10,4,0,53,2,14,2,1,0,2,5,5,2
+social geography,0,2,1,0,0,3,6,1,2,0,4,0,0,1,5,0,4,2,0,3,8,8,0,0,0,0,0,3,2,1,114,1,0,0,0,0,0,1,0
+sociology,7,1,0,7,0,2,3,12,2,0,2,1,3,0,6,1,6,0,0,1,5,5,0,2,2,0,6,11,10,18,1,66,1,4,5,6,4,11,0
+media and communications,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,0,1,0
+educational sciences,0,0,0,1,0,0,0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,2,3,0,0,0,10,1,0,0,0,0
+languages and literature,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,4,2,0,1,1,0,26,2,4,1,3
+arts,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,3,13,2,4,1
+"philosophy, ethics and religion",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,0,0,1,3,26,1,0
+history and archaeology,0,0,0,0,0,1,4,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,1,2,0,1,0,0,1,3,7,23,4
+other humanities,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,2,2,1,0,3

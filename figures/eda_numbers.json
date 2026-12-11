@@ -1,0 +1,404 @@
+{
+  "raw_rows": 35378,
+  "raw_cols": 19,
+  "missing": {
+    "startDate": 11,
+    "endDate": 11,
+    "masterCall": 20358,
+    "euroSciVocCode": 3326,
+    "publicationID": 18166,
+    "patentID": 34499
+  },
+  "dup_summaries": 25,
+  "short_summaries_lt10w": 12,
+  "scivoc_rows": 1013,
+  "scivoc_no_code": 3,
+  "scivoc_per_level": {
+    "1": 7,
+    "2": 41,
+    "3": 254,
+    "4": 439,
+    "5": 227,
+    "6": 37,
+    "7": 8
+  },
+  "kept": 31982,
+  "n_classes_l2": 39,
+  "n_classes_l1": 6,
+  "split_sizes": {
+    "train": 22387,
+    "test": 4800,
+    "val": 4795
+  },
+  "l2_max": {
+    "label_l2_name": "biological sciences",
+    "n": 3464,
+    "pct": 10.831092489525359
+  },
+  "l2_min": {
+    "label_l2_name": "other medical sciences",
+    "n": 9,
+    "pct": 0.028140829216434245
+  },
+  "l2_imbalance_ratio": 384.8888888888889,
+  "l2_classes_lt100": 7,
+  "l2_top5_pct": 40.416484272403224,
+  "l1_dist": {
+    "natural sciences": [
+      12523,
+      39.2
+    ],
+    "engineering and technology": [
+      6625,
+      20.7
+    ],
+    "social sciences": [
+      5907,
+      18.5
+    ],
+    "medical and health sciences": [
+      5134,
+      16.1
+    ],
+    "humanities": [
+      1146,
+      3.6
+    ],
+    "agricultural sciences": [
+      647,
+      2.0
+    ]
+  },
+  "baseline": {
+    "l2": {
+      "majority_class": "biological sciences",
+      "accuracy": 0.10833333333333334,
+      "macro_f1": 0.005012531328320802
+    },
+    "l1": {
+      "majority_class": "natural sciences",
+      "accuracy": 0.39166666666666666,
+      "macro_f1": 0.09381237524950099
+    }
+  },
+  "ambiguity": {
+    "l2": {
+      "unambiguous_pct": 32.227502970420865,
+      "majority_changes_pct": 12.106810080670376
+    },
+    "l1": {
+      "unambiguous_pct": 47.22969170158214,
+      "majority_changes_pct": 11.518979425927084
+    }
+  },
+  "summary_words": {
+    "count": 31982.0,
+    "mean": 265.34441248202114,
+    "std": 41.85401963848149,
+    "min": 1.0,
+    "25%": 257.0,
+    "50%": 276.0,
+    "75%": 289.0,
+    "max": 587.0
+  },
+  "per_year": {
+    "2014": 311,
+    "2015": 4473,
+    "2016": 4675,
+    "2017": 4667,
+    "2018": 4540,
+    "2019": 4799,
+    "2020": 3823,
+    "2021": 3833,
+    "2022": 848,
+    "2023": 2
+  },
+  "n_coord_countries": 57,
+  "top_countries": {
+    "UK": 5027,
+    "ES": 3928,
+    "DE": 3464,
+    "FR": 3035,
+    "IT": 2821
+  },
+  "top_terms": [
+    [
+      "project",
+      26088,
+      60.9
+    ],
+    [
+      "new",
+      20124,
+      50.3
+    ],
+    [
+      "research",
+      18738,
+      40.9
+    ],
+    [
+      "based",
+      13719,
+      40.1
+    ],
+    [
+      "data",
+      12851,
+      25.3
+    ],
+    [
+      "high",
+      11713,
+      33.4
+    ],
+    [
+      "development",
+      11239,
+      33.7
+    ],
+    [
+      "energy",
+      10321,
+      17.1
+    ],
+    [
+      "use",
+      10059,
+      31.9
+    ],
+    [
+      "market",
+      10006,
+      22.0
+    ],
+    [
+      "technology",
+      9816,
+      26.0
+    ],
+    [
+      "european",
+      9217,
+      24.5
+    ],
+    [
+      "develop",
+      8822,
+      30.2
+    ],
+    [
+      "systems",
+      8811,
+      22.8
+    ],
+    [
+      "time",
+      8155,
+      25.4
+    ],
+    [
+      "novel",
+      8046,
+      26.1
+    ],
+    [
+      "using",
+      7718,
+      26.4
+    ],
+    [
+      "provide",
+      7564,
+      27.0
+    ],
+    [
+      "approach",
+      7181,
+      25.0
+    ],
+    [
+      "study",
+      7036,
+      22.2
+    ],
+    [
+      "potential",
+      6981,
+      24.5
+    ],
+    [
+      "different",
+      6749,
+      22.2
+    ],
+    [
+      "innovative",
+      6587,
+      23.2
+    ],
+    [
+      "europe",
+      6567,
+      20.3
+    ],
+    [
+      "cell",
+      6546,
+      11.8
+    ]
+  ],
+  "vocab_size_min5": 21434,
+  "terms_df_gt50pct": [
+    "new",
+    "project"
+  ],
+  "distinctive_terms_l1": {
+    "natural sciences": [
+      "quantum",
+      "physics",
+      "data",
+      "climate",
+      "theory",
+      "molecular",
+      "dna",
+      "understanding",
+      "species",
+      "dynamics"
+    ],
+    "engineering and technology": [
+      "energy",
+      "technology",
+      "materials",
+      "power",
+      "cost",
+      "market",
+      "technologies",
+      "industrial",
+      "renewable",
+      "solar"
+    ],
+    "medical and health sciences": [
+      "patients",
+      "clinical",
+      "cancer",
+      "disease",
+      "cells",
+      "cell",
+      "treatment",
+      "drug",
+      "patient",
+      "diseases"
+    ],
+    "social sciences": [
+      "innovation",
+      "policy",
+      "social",
+      "smes",
+      "transport",
+      "services",
+      "political",
+      "management",
+      "sme",
+      "support"
+    ],
+    "agricultural sciences": [
+      "food",
+      "wood",
+      "plant",
+      "farming",
+      "agriculture",
+      "production",
+      "farmers",
+      "crop",
+      "products",
+      "agricultural"
+    ],
+    "humanities": [
+      "history",
+      "cultural",
+      "historical",
+      "language",
+      "century",
+      "political",
+      "linguistic",
+      "texts",
+      "literary",
+      "religious"
+    ]
+  },
+  "examples_l1": {
+    "natural sciences": [
+      [
+        "ForMMI",
+        "Forest management-mortality interactions \u2013 quantification of management effects on tree mortality and implications for carbon cycling",
+        "mathematics"
+      ],
+      [
+        "TIMP",
+        "Ultrahigh-speed nanometer-scale microscopy",
+        "physical sciences"
+      ]
+    ],
+    "engineering and technology": [
+      [
+        "SH2APED",
+        "STORAGE OF HYDROGEN: ALTERNATIVE PRESSURE ENCLOSURE DEVELOPMENT",
+        "mechanical engineering"
+      ],
+      [
+        "TOX-Free",
+        "TOXicity assessment on neurons and cardiomyocytes by means of FluoRescence Emitting Electrodes",
+        "electrical engineering, electronic engineering, information engineering"
+      ]
+    ],
+    "medical and health sciences": [
+      [
+        "Plasmanorg",
+        "Environmental-friendly organic chemical synthesis in plasma reactor",
+        "basic medicine"
+      ],
+      [
+        "ImmunAID",
+        "Immunome project consortium for AutoInflammatory Disorders",
+        "basic medicine"
+      ]
+    ],
+    "social sciences": [
+      [
+        "MERID",
+        "Middle East Research and Innovation Dialogue",
+        "political sciences"
+      ],
+      [
+        "RAISD",
+        "Reshaping Attention and Inclusion Strategies for Distinctively vulnerable people among the forcibly displaced",
+        "political sciences"
+      ]
+    ],
+    "agricultural sciences": [
+      [
+        "MicroLAB",
+        "MicroLAB lab-on-a-cartridge, a disruptive concept. Towards an innovative solution for food safety",
+        "animal and dairy science"
+      ],
+      [
+        "ABD",
+        "A bioengineered, naturally-derived, sustainable biocide for breaking down organic biofilms formed by drug-resistant bacteria.",
+        "veterinary sciences"
+      ]
+    ],
+    "humanities": [
+      [
+        "LIAE",
+        "Laughing in an Emergency: Humour, Cultural Resilience and Contemporary Art",
+        "arts"
+      ],
+      [
+        "Defera",
+        "Defera - Service Platform for Visual Language Users and Interpreters to Communicate with Spoken Languages Users",
+        "languages and literature"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+family,classes,BERT (MLP),RoBERTa (MLP),SciBERT (MLP),SPECTER2 (MLP)
+agricultural sciences,4,13.9,11.0,11.2,17.0
+engineering and technology,11,26.0,24.7,26.4,29.4
+humanities,5,38.2,34.4,29.4,28.8
+medical and health sciences,5,33.7,29.9,33.0,36.1
+natural sciences,6,48.8,47.5,48.0,48.9
+social sciences,8,32.2,32.6,31.7,32.4

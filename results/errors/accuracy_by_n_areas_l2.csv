@@ -1,0 +1,9 @@
+,1 area,2 areas,3 areas,4+ areas
+TF-IDF + LogReg,66.0,52.2,40.2,30.4
+TF-IDF + MLP,60.2,45.8,35.8,28.0
+W2V + LogReg,58.4,46.8,37.4,27.3
+W2V + MLP,55.1,44.1,34.8,26.4
+BERT frozen + LogReg,59.8,45.0,38.4,28.0
+BERT frozen + MLP,56.1,43.0,34.2,26.0
+BERT fine-tuning,70.1,59.7,53.8,46.0
+(test projects),1548.0,1488.0,1079.0,685.0

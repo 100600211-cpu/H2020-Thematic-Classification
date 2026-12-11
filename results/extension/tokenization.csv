@@ -1,0 +1,5 @@
+encoder,model,vocabulary,tokens per abstract (median),abstracts > 512 tokens,% words cut into pieces,pieces per word
+BERT,bert-base-uncased,30522,366.0,28,9.909,1.181
+RoBERTa,roberta-base,50265,363.0,26,9.552,1.164
+SciBERT,allenai/scibert_scivocab_uncased,31090,351.0,18,8.108,1.126
+SPECTER2,allenai/specter2_base,31090,351.0,18,8.108,1.126

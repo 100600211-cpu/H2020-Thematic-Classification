@@ -1,0 +1,16 @@
+{
+  "name": "roberta_mean_l2",
+  "hidden_layers": "(512,)",
+  "dropout": "0.5",
+  "lr": "0.0003",
+  "weight_decay": "0.0001",
+  "balanced": "True",
+  "best_epoch": 39,
+  "f1_val": 0.34277805425332136,
+  "accuracy": 0.4175,
+  "macro_f1": 0.30324694010519154,
+  "ic95": [
+    0.2871219356319405,
+    0.3170619269574441
+  ]
+}

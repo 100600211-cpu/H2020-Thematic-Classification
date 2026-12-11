@@ -1,0 +1,2 @@
+run,lr,epochs,f1_val
+bert_l1_lr5e-05_ep6,5e-05,6,0.6820043642595541

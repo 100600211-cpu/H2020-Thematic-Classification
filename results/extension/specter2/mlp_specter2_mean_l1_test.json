@@ -1,0 +1,16 @@
+{
+  "name": "specter2_mean_l1",
+  "hidden_layers": "(512,)",
+  "dropout": "0.3",
+  "lr": "0.0003",
+  "weight_decay": "0.0001",
+  "balanced": "False",
+  "best_epoch": 13,
+  "f1_val": 0.6044364350886071,
+  "accuracy": 0.66375,
+  "macro_f1": 0.6239650310868998,
+  "ic95": [
+    0.6017394894121346,
+    0.646147276353635
+  ]
+}

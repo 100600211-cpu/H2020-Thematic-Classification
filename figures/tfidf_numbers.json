@@ -1,0 +1,79 @@
+{
+  "min_df": 5,
+  "max_df": 0.5,
+  "ngram_range": [
+    1,
+    1
+  ],
+  "vocab_size": 16230,
+  "vocab_before_pruning": 75151,
+  "removed_rare": 58918,
+  "removed_common": 3,
+  "removed_common_terms": [
+    "develop",
+    "new",
+    "project"
+  ],
+  "train": {
+    "shape": [
+      22387,
+      16230
+    ],
+    "density_pct": 0.6368598468969963,
+    "terms_per_doc_median": 106.0,
+    "empty_docs": 1
+  },
+  "val": {
+    "shape": [
+      4795,
+      16230
+    ],
+    "density_pct": 0.6341260953563125,
+    "terms_per_doc_median": 106.0,
+    "empty_docs": 0
+  },
+  "test": {
+    "shape": [
+      4800,
+      16230
+    ],
+    "density_pct": 0.6347594475251591,
+    "terms_per_doc_median": 106.0,
+    "empty_docs": 0
+  },
+  "lowest_idf_terms": [
+    "base",
+    "research",
+    "aim",
+    "provide",
+    "system",
+    "high",
+    "technology",
+    "development",
+    "study",
+    "approach",
+    "use",
+    "process",
+    "model",
+    "result",
+    "time"
+  ],
+  "highest_idf_terms": [
+    "wtsh",
+    "abrasive",
+    "zeiss",
+    "xuv",
+    "wouldnot",
+    "phospho",
+    "phosphine",
+    "quieter",
+    "queisser",
+    "epitranscriptomic",
+    "epileptogenesis",
+    "lupin",
+    "lto",
+    "lsp",
+    "absenteeism"
+  ],
+  "svd2_explained_variance_pct": 1.0000292008578078
+}
