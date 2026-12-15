@@ -313,6 +313,8 @@ At level 2 the validation score peaks at `C = 0.1` and falls at `C = 1`. At leve
 | 2 | (512,) | 0.3 | 3e-4 | 1e-4 | yes | 46 | 0.344 |
 | 1 | (512, 256) | 0.5 | 3e-4 | 1e-4 | no | 20 | 0.615 |
 
+![Learning curves of the Word2Vec network](results/word2vec/mlp_w2v_l2_curves.png)
+
 On the test split, Word2Vec obtains macro-F1 **0.305** (logistic regression) and **0.318** (network) at level 2, and **0.587** and **0.615** at level 1 (Section 7.1).
 
 
