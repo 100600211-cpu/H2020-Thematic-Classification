@@ -295,6 +295,27 @@ Each abstract is the **average of the vectors of its words** (`src/rep_word2vec.
 
 ![Choice of the word vectors on validation](figures/w2v_selection.png)
 
+**Logistic regression** (`src/logreg_word2vec.py`) on the standardised document vectors: grid `C` ∈ {0.001, 0.01, 0.1, 1}. Chosen: **`C = 0.1`** at level 2 (validation macro-F1 0.325) and **`C = 1`** at level 1 (validation macro-F1 0.579).
+
+| C | Level 2: macro-F1 val | Level 1: macro-F1 val |
+| ----: | ----: | ----: |
+| 0.001 | 0.254 | 0.554 |
+| 0.01 | 0.301 | 0.570 |
+| **0.1** | **0.325** | 0.576 |
+| **1** | 0.316 | **0.579** |
+
+At level 2 the validation score peaks at `C = 0.1` and falls at `C = 1`. At level 1 the best value is the largest of the grid, but the curve is almost flat (0.576 → 0.579).
+
+**Neural network** (`src/run_word2vec_mlp.py`), with the shared grid of 48 configurations:
+
+| Level | Hidden layers | Dropout | Learning rate | Weight decay | Class weights | Best epoch | Validation macro-F1 |
+| :---- | :---- | ----: | ----: | ----: | :---- | ----: | ----: |
+| 2 | (512,) | 0.3 | 3e-4 | 1e-4 | yes | 46 | 0.344 |
+| 1 | (512, 256) | 0.5 | 3e-4 | 1e-4 | no | 20 | 0.615 |
+
+On the test split, Word2Vec obtains macro-F1 **0.305** (logistic regression) and **0.318** (network) at level 2, and **0.587** and **0.615** at level 1 (Section 7.1).
+
+
 ### 5.3 Contextual embeddings: frozen BERT
 
 Unlike TF-IDF and Word2Vec, which do not adapt each word representation to its surrounding context, contextual embeddings depend on the words around them. For example, the word *cell* receives different representations in "cancer cell" and "solar cell".
