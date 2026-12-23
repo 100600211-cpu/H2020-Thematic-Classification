@@ -550,5 +550,5 @@ figures/            every figure of this report
 - **Pretrained models** (Hugging Face): `bert-base-uncased` (Devlin et al., 2019), `roberta-base` (Liu et al., 2019), `allenai/scibert_scivocab_uncased` (Beltagy et al., 2019), `allenai/specter2_base` (Singh et al., 2023). **Word vectors**: GloVe `glove-wiki-gigaword-300` (Pennington et al., 2014). **spaCy** `en_core_web_md`.  
 - **Libraries**: scikit-learn, PyTorch, Hugging Face Transformers and Datasets, gensim, spaCy, pandas, NumPy, SciPy, Matplotlib, wordcloud.  
 - The PyTorch network and its training loop follow the course notebook *Deep networks with PyTorch*; the preprocessing follows the course slides *Text Vectorization I* and the appendix of the assignment.  
-- **Use of AI tools.**: Generative AI tools (Claude and ChatGPT) were used in this project to generate code and to write certain parts of this README. The team reviewed all AI-generated code and text. In all cases, project decisions were made by the members of the team.
+- **Use of AI tools**: Generative AI tools (Claude and ChatGPT) were used in this project to generate code and to write certain parts of this README. The team reviewed all AI-generated code and text. In all cases, project decisions were made by the members of the team.
 
